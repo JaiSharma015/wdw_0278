@@ -1,0 +1,223 @@
+
+/* Remove default spacing */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f5f8;
+    padding: 30px;
+}
+
+/* Main Container */
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: auto;
+    border: 2px solid #102b50;
+    border-radius: 15px;
+    padding: 15px;
+    background-color: white;
+}
+
+/* Header */
+header {
+    background-color: #102b50;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 12px;
+}
+
+header h1 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 14px;
+    color: #dce5f0;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: #102b50;
+    padding: 12px;
+    margin-top: 10px;
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: orange;
+}
+
+/* Product Card */
+.product-card {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 25px 10px;
+    padding: 25px;
+    border: 2px solid #dce5ec;
+    border-radius: 15px;
+    background-color: #fafafa;
+}
+
+/* Product Image Section */
+.product-image {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Laptop Design */
+.laptop {
+    width: 280px;
+    position: relative;
+}
+
+/* Laptop Screen */
+.screen {
+    height: 145px;
+    background: linear-gradient(
+        120deg,
+        #0879d1,
+        #03458f
+    );
+    border: 10px solid #222;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Circle on Laptop Screen */
+.circle {
+    width: 100px;
+    height: 100px;
+    background-color: #36a8bd;
+    border-radius: 50%;
+    opacity: 0.8;
+}
+
+/* Laptop Keyboard/Base */
+.keyboard {
+    width: 110%;
+    height: 15px;
+    background: linear-gradient(
+        #d1d5d8,
+        #999
+    );
+    margin-left: -5%;
+    clip-path: polygon(10% 0, 90% 0, 100% 100%, 0 100%);
+}
+
+/* Product Information */
+.product-info {
+    width: 50%;
+}
+
+.product-info h2 {
+    font-size: 23px;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.description {
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.product-info h3 {
+    margin-bottom: 10px;
+    color: #222;
+}
+
+.product-info ul {
+    padding-left: 20px;
+    line-height: 1.8;
+    color: #555;
+    font-size: 14px;
+}
+
+/* Bottom Section */
+.bottom-section {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+    flex-wrap: wrap;
+}
+
+/* Product Price */
+.price {
+    color: #a94c40 !important;
+    font-size: 22px !important;
+    margin-right: 10px;
+}
+
+/* Buttons */
+button {
+    border: none;
+    padding: 10px 16px;
+    border-radius: 7px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.buy-btn {
+    background-color: #0879c9;
+}
+
+.cart-btn {
+    background-color: #e68a29;
+}
+
+.buy-btn:hover {
+    background-color: #005b9e;
+}
+
+.cart-btn:hover {
+    background-color: #c96c12;
+}
+
+/* Responsive Design */
+@media (max-width: 650px) {
+
+    .container {
+        width: 100%;
+    }
+
+    .product-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .product-image,
+    .product-info {
+        width: 100%;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+
+}
